@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="mancala/mancala.vcxproj" Id="a00ecbd7-2056-46a2-a3d9-6c1a1aa59bc7" />
+</Solution>
